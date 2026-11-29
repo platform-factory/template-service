@@ -19,8 +19,6 @@ the attribution to keep is in [NOTICE](NOTICE).
 
 **Status, 2026-11-28:** scaffold, with nothing to copy. No milestone has
 built it ([milestones](https://github.com/platform-factory/platform-factory-concept/blob/main/docs/GLOSSARY.md)):
-M1, M2, M2b and M3 closed without it, and M4, pre-registered and not yet run,
-leaves it out
-([ADR-0024](https://github.com/platform-factory/platform-factory-concept/blob/main/docs/adr/0024-the-ladder-on-one-ci-only-change-class.md)
-§15). No ADR or build-log entry in the design seed names a milestone that
+M1, M2, M2b and M3 closed without it.
+No ADR or build-log entry in the design seed names a milestone that
 builds it.
